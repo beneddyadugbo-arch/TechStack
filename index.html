@@ -646,11 +646,11 @@ const tick = setInterval(() => {
 }, 1000);
 
 // ── AFFILIATE TRACKING ──
-const AFFILIATE_URL = "https://payhip.com/EEM26?af=af69df472bcb791";
+const BASE_URL = "https://payhip.com/b/xeqSM/af69df472bcb791";
 function setLinks(){
   ['hero-dl','final-dl','float-dl','nav-dl','proof-dl'].forEach(id => {
     const el = document.getElementById(id);
-    if(el) el.href = AFFILIATE_URL;
+    if(el) el.href = BASE_URL;
   });
 }
 setLinks();
@@ -663,11 +663,11 @@ const obs = new IntersectionObserver(entries => {
 }, { threshold: 0.07 });
 document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
 
-// ── BUY BUTTONS ──
+// ── PAYHIP POPUP ──
 document.querySelectorAll('.buy-trigger').forEach(el => {
   el.addEventListener('click', function(e) {
     e.preventDefault();
-    window.open('https://payhip.com/EEM26?af=af69df472bcb791', '_blank');
+    window.open('https://payhip.com/b/xeqSM/af69df472bcb791', '_blank');
   });
 });
 </script>
